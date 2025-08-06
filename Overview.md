@@ -13,8 +13,8 @@ The `Optimex Lending Protocol` is a cross-chain lending framework designed to fa
 
 ### Smart Contract Architecture
 
-<img width="1200" 
-height="600" 
+<img width="900" 
+height="500" 
 alt="Optimex-Lending" 
 src="https://github.com/user-attachments/assets/a8e63a5c-c333-4d1a-a759-e564195258b3" 
 />
