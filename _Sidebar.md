@@ -10,4 +10,4 @@
 
 ## [Contracts](Contracts)
 - [Structs & Types](Structs-&-Types)
-- [Interfaces](Interfaces)
+- [Interfaces](Contract-Interfaces)
